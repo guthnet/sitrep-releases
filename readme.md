@@ -16,6 +16,18 @@ Sitrep watches the game's log files. Tasks you start, finish or fail, the map yo
 
 One screen for where you stand: your profile, a quick item look-up, the tasks you moved last, where to raid next, hideout and stash progress, the Collector, prestige, and each trader's loyalty level. Every tile opens its own screen.
 
+### Stash
+
+Every item a task or hideout level still needs, how many, and whether it must be found in raid. Pick one to see exactly what it's for. Keep your counts here and the rest of the app uses them.
+
+![Stash](screenshots/stash.png)
+
+### Hideout
+
+Every station, with its in-game icon and level. Pick one to see what each level needs: items with counts from your stash, and which stations or skills come first.
+
+![Hideout](screenshots/hideout.png)
+
 ### Tasks
 
 Every task by trader. Each one shows its objectives (tick them off or count them up), the wiki's guide, what it needs and what it unlocks. Finishing a task also finishes the ones before it.
@@ -29,40 +41,6 @@ Turn the map on to see a task's objectives pinned on the map.
 The planner puts every open objective on a map at once, and counts them per map, so you can pick the raid that gets the most done.
 
 ![Map planner](screenshots/planner.png)
-
-### Tardex
-
-Every item in the game. Search, browse by category and sort by value. An item's page shows its prices and the best trader to sell to, what tasks and hideout levels need it, and where to find it: the containers it turns up in, spots by map, bosses that usually carry it and tasks that reward it. Keys show what they unlock and what's behind the door.
-
-![Tardex](screenshots/tardex.png)
-
-Crafts and barters show both ways: how to make or trade for the item, and what it goes into. Hover a picture for its name; click it to open that item.
-
-![Crafts and barters](screenshots/tardex-crafts.png)
-
-Alt+click (or Ctrl+right-click) any item anywhere in Sitrep to slide out its Tardex page over the screen you're on. Click off it to put it away.
-
-![Tardex slide-out](screenshots/tardex-peek.png)
-
-### Hideout
-
-Every station, with its in-game icon and level. Pick one to see what each level needs: items with counts from your stash, and which stations or skills come first.
-
-![Hideout](screenshots/hideout.png)
-
-### Stash
-
-Every item a task or hideout level still needs, how many, and whether it must be found in raid. Pick one to see exactly what it's for. Keep your counts here and the rest of the app uses them.
-
-![Stash](screenshots/stash.png)
-
-### Raid
-
-Opened from the reticle in the top bar. It follows the map you load into and lists only what matters there: open objectives, and what to bring to plant, mark or unlock. It can pop out into a small always-on-top window for a second monitor.
-
-When the raid ends, it asks "Found anything?" and lists the items you still need, with a + to count each one you found in raid.
-
-![Found anything?](screenshots/raid-found.png)
 
 ### Collector
 
@@ -83,6 +61,28 @@ Every map, with place names. Drag to move, scroll to zoom. Buildings with floors
 ![Interchange](screenshots/maps.png)
 
 ![Interchange, 2nd floor](screenshots/maps-floor.png)
+
+### Tardex
+
+Every item in the game. Search, browse by category and sort by value. An item's page shows its prices and the best trader to sell to, what tasks and hideout levels need it, and where to find it: the containers it turns up in, spots by map, bosses that usually carry it and tasks that reward it. Keys show what they unlock and what's behind the door.
+
+![Tardex](screenshots/tardex.png)
+
+Crafts and barters show both ways: how to make or trade for the item, and what it goes into. Hover a picture for its name; click it to open that item.
+
+![Crafts and barters](screenshots/tardex-crafts.png)
+
+Alt+click (or Ctrl+right-click) any item anywhere in Sitrep to slide out its Tardex page over the screen you're on. Click off it to put it away.
+
+![Tardex slide-out](screenshots/tardex-peek.png)
+
+### Raid
+
+Opened from the reticle in the top bar. It follows the map you load into and lists only what matters there: open objectives, and what to bring to plant, mark or unlock. It can pop out into a small always-on-top window for a second monitor.
+
+When the raid ends, it asks "Found anything?" and lists the items you still need, with a + to count each one you found in raid.
+
+![Found anything?](screenshots/raid-found.png)
 
 ### Settings and release notes
 
