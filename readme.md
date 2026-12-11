@@ -1,8 +1,8 @@
-# Sitrep
+# Tardex
 
 A raid assistant for EFT: your tasks, hideout and the items to keep, plus every item in the game, kept up to date from the game's log files.
 
-Sitrep only reads the game's log files, with sharing that never blocks the game. It never touches game memory, network traffic or game files. TarkovTracker.org sync is optional.
+Tardex only reads the game's log files, with sharing that never blocks the game. It never touches game memory, network traffic or game files. TarkovTracker.org sync is optional.
 
 ![Home](screenshots/home.png)
 
@@ -10,7 +10,7 @@ Sitrep only reads the game's log files, with sharing that never blocks the game.
 
 ### Updates itself while you play
 
-Sitrep watches the game's log files. Tasks you start, finish or fail, the map you load into, and when a raid starts or ends all show up without you touching anything, each with a notice you can undo. PvP and PvE are kept apart.
+Tardex watches the game's log files. Tasks you start, finish or fail, the map you load into, and when a raid starts or ends all show up without you touching anything, each with a notice you can undo. PvP and PvE are kept apart.
 
 ### Home
 
@@ -30,7 +30,7 @@ Every station, with its in-game icon and level. Pick one to see what each level 
 
 ### Tasks
 
-Every task by trader. Each one shows its objectives (tick them off or count them up), the wiki's guide, what it needs and what it unlocks. Finishing a task also finishes the ones before it.
+Every task by trader. Each one shows its objectives (tick them off or count them up), the community wiki's guide, what it needs and what it unlocks. Finishing a task also finishes the ones before it.
 
 ![Tasks](screenshots/tasks.png)
 
@@ -50,7 +50,7 @@ Every item the Collector task takes, against the same stash counts, so you know 
 
 ### Prestige
 
-New Beginning's objectives for each prestige level, with ticks and counts. There's also a guide to every figurine: which hand-ins take it and where it spawns, by map, from the wiki. Search by name or by place ("dorms", "D-2", "Killa"), and filter by category and map.
+New Beginning's objectives for each prestige level, with ticks and counts. There's also a guide to every figurine: which hand-ins take it and where it spawns, by map, from the community wiki. Search by name or by place ("dorms", "D-2", "Killa"), and filter by category and map.
 
 ![Prestige](screenshots/prestige.png)
 
@@ -62,19 +62,19 @@ Every map, with place names. Drag to move, scroll to zoom. Buildings with floors
 
 ![Interchange, 2nd floor](screenshots/maps-floor.png)
 
-### Tardex
+### Wiki
 
 Every item in the game. Search, browse by category and sort by value. An item's page shows its prices and the best trader to sell to, what tasks and hideout levels need it, and where to find it: the containers it turns up in, spots by map, bosses that usually carry it and tasks that reward it. Keys show what they unlock and what's behind the door.
 
-![Tardex](screenshots/tardex.png)
+![Wiki](screenshots/wiki.png)
 
 Crafts and barters show both ways: how to make or trade for the item, and what it goes into. Hover a picture for its name; click it to open that item.
 
-![Crafts and barters](screenshots/tardex-crafts.png)
+![Crafts and barters](screenshots/wiki-crafts.png)
 
-Alt+click (or Ctrl+right-click) any item anywhere in Sitrep to slide out its Tardex page over the screen you're on. Click off it to put it away.
+Alt+click (or Ctrl+right-click) any item anywhere in Tardex to slide out its Wiki page over the screen you're on. Click off it to put it away.
 
-![Tardex slide-out](screenshots/tardex-peek.png)
+![Wiki slide-out](screenshots/wiki-peek.png)
 
 ### Raid
 
@@ -92,20 +92,20 @@ Profiles for PvP, PvE and seasons, themes, game data and game log options, and T
 
 ## Install
 
-1. Download **GuthNet.Sitrep-win-Setup.exe** from the [latest release](https://github.com/guthnet/sitrep-releases/releases/latest).
-2. Run it. If Windows says *"Windows protected your PC"*, click **More info → Run anyway**. Sitrep isn't officially code-signed.
-3. Sitrep will launch after installation. You can launch it from **Start → GuthNet → Sitrep**.
+1. Download **GuthNet.Tardex-win-Setup.exe** from the [latest release](https://github.com/guthnet/tardex-releases/releases/latest).
+2. Run it. If Windows says *"Windows protected your PC"*, click **More info → Run anyway**. Tardex isn't officially code-signed.
+3. Tardex will launch after installation. You can launch it from **Start → GuthNet → Tardex**.
 
-Needs Windows 10 or 11 (64-bit). Sitrep finds the game folder through the launcher or Steam; if it can't, choose it in **Settings → Game logs**.
+Needs Windows 10 or 11 (64-bit). Tardex finds the game folder through the launcher or Steam; if it can't, choose it in **Settings → Game logs**.
 
-Sitrep updates itself: when a new version is ready, a bar at the top offers to restart into it.
+Tardex updates itself. It checks for a new version as it starts and installs it before opening; if one comes out while Tardex is open, a bar at the top offers to restart into it.
 
 ## Portable
 
-Download **GuthNet.Sitrep-win-Portable.zip**, unzip it anywhere and run **Sitrep.exe**.
+Download **GuthNet.Tardex-win-Portable.zip**, unzip it anywhere and run **Tardex.exe**.
 
 ## Uninstall
 
-**Settings → Apps → Installed apps**, find **Sitrep**, click **Uninstall**.
+**Settings → Apps → Installed apps**, find **Tardex**, click **Uninstall**.
 
 Game data from [tarkov.dev](https://tarkov.dev). Item notes, containers, key details and task guides from the EFT wiki. Not affiliated with or endorsed by Battlestate Games.
